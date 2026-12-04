@@ -2,7 +2,7 @@
 
 Public notices for the Paw Papers app (privacy policy), published with GitHub Pages.
 
-Status: private draft, Pages not enabled.
+Status: published with GitHub Pages at https://dang1507.github.io/paw-papers-notices/privacy/ (2026-12-04).
 
 To publish (GitHub Free needs a public repo for Pages):
 

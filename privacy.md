@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Paw Papers privacy policy
 
-_Last updated: 27 November 2026 (draft)_
+_Last updated: 4 December 2026_
 
 Paw Papers keeps your pets' records on your phone. This policy says what the app stores, what leaves the phone, and how to delete it.
 
@@ -44,4 +44,4 @@ If this policy changes, the new version will be posted here with a new date.
 
 ## Contact
 
-Questions: TODO contact email.
+Questions: [dktp.studios@gmail.com](mailto:dktp.studios@gmail.com)
